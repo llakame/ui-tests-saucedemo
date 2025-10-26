@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="DemoQA UI Tests" verbose="1">
+    <test name="Elements Tests">
+        <classes>
+            <class name="tests.ElementsTests"/>
+            <class name="tests.AlertsTests"/>
+        </classes>
+    </test>
+    <listeners>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+    </listeners>
+</suite>
